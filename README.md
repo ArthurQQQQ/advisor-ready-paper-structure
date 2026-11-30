@@ -27,9 +27,9 @@ The approach starts at a level a reader new to the field can follow. Each close 
 
 [Five-question framing and paper-type criteria](references/research-framing.md)
 
-The [shared writing foundation](references/writing-foundations.md), adapted from the supplied Writing tips, governs the prose across these workflows. It covers the central insight, the five-question introduction followed by findings and contributions, intuition before mathematics, experiment narration, self-contained displays, and clear sentences with stable terminology.
+The supplied **Writing tips is the core narrative framework** of this skill, maintained in the [shared foundation](references/writing-foundations.md). The debate, paper-type choice, section guidance and visual output apply that framework. It covers the central insight, the five-question introduction followed by findings and contributions, intuition before mathematics, experiment narration, self-contained displays, and clear sentences with stable terminology.
 
-For structure and method diagrams, explore [schematic references from recent ICML papers](references/figure-styles.md). Compare the modules, graphs, connections, palette and typography themselves before choosing a reference. The skill adapts the selected treatment to your research and carries it through the paper. Measured results are plotted from source data.
+For structure and method diagrams, the [selected visual profile](references/figure-styles.md) uses a white background, blue academic hierarchy, precise technical illustration and fine teal connections. The skill adapts this treatment to your research and carries it through the paper. You can supply another reference. Measured results are plotted from source data.
 
 Manuscript prose states the contribution, method and findings directly. Internal draft versions, run labels and editorial checks stay in the working record.
 

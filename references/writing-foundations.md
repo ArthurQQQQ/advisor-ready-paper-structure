@@ -1,6 +1,6 @@
-# Shared writing foundation
+# Core narrative framework · Writing tips
 
-Arthur designated the supplied *Writing tips.docx* as the underlying writing framework on 2026-11-25. This guide adapts its principles for the existing writing workflows.
+Arthur's supplied *Writing tips.docx* is the shared core narrative framework for the writing skills. This guide is its operational adaptation: use its relevant principles throughout research framing, organization, drafting and revision. The five-question debate develops the argument; the method/analysis choice organizes it; section guidance and visual presentation put it into practice.
 
 Apply the language and reader-guidance principles whenever drafting or revising prose. Apply the research-section guidance to the sections in scope, with the structure appropriate to a method or analysis paper. Use the author's requested genre, voice, venue and artifact format.
 
@@ -60,7 +60,7 @@ For a method paper, a useful opening figure illustrates the problem and core ins
 
 Apply the actual venue's format to the appendix and supplement as well as the main text. Check affected figures, tables, widths and cross-references against the supplied or current applicable template.
 
-When the author wants generated concept or method diagrams, use the optional [paper-figure reference workflow](figure-styles.md). Start with actual figures from comparable papers, record the author's selection and adapt the chosen organization to the current content. Keep the paper's figures consistent. Measured results are plotted from their source data.
+When the author wants generated concept or method diagrams, use the optional [paper-figure reference workflow](figure-styles.md). Carry forward the author's confirmed visual profile and adapt it to the current scientific content. Arthur's selected reference uses a white ground, blue academic hierarchy, precise technical illustration and restrained teal connections. A supplied reference or a paper-specific choice can replace this profile. Keep the paper's figures consistent. Measured results are plotted from their source data.
 
 ## Conclusion
 

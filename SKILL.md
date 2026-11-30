@@ -7,7 +7,11 @@ description: "Develop research ideas through five-question debate and sourced pr
 
 Respect the author's research question, scientific scope, and target format. Choose the workflow that matches what they want to do now.
 
-Use the [shared writing foundation](references/writing-foundations.md), adapted from Arthur's supplied Writing tips, for every task that drafts, restructures or polishes prose. Apply its relevant section and sentence guidance after choosing the research framing and paper type.
+## Core narrative framework · Writing tips
+
+Arthur's supplied *Writing tips*, maintained in the [shared writing foundation](references/writing-foundations.md), is this skill's core narrative framework. Read its relevant principles and use them throughout research framing, structure, drafting and revision. The five-question debate, method/analysis choice, section playbook and visual presentation apply this framework to the current task. Scale the guidance to the requested sections and artifact.
+
+## Choose the workflow
 
 - When the user sends an approved selection from **Open in Codex** or supplies an approval manifest, follow [the approved revision workflow](references/approved-revisions.md) to produce the revised files and a change record.
 - When the user wants to develop an idea, debate a research design, find prior work, or create or fill a Quick Paper, follow the [research ideation workflow](references/research-ideation.md) and its [five-question framing](references/research-framing.md). Iterate on the problem, value, challenges, close prior work and general approach, using targeted literature searches during discussion. Ask for topic confirmation before fixing the formal comparison plan. Before writing, identify whether the primary contribution calls for a method or analysis paper structure. Before replying to each substantive research turn, save the author's point and your takeaway to the Research Wall and update the linked paper blocks and evidence.
@@ -52,7 +56,7 @@ At a substantive gap, say what to add or verify as one of the node's edits. For 
 
 Plan only figures and tables needed for an argument. Reserve each at its intended section with a provisional title, the claim it would support, source or gap IDs, and enough specification to build it. For a figure give panels, axes/units or diagram components and the intended comparison. For a table give rows, columns, metric, analysis set, and uncertainty where applicable. Leave missing data cells and plot regions empty. Mark them with an adjacent note, never with dummy numbers, fabricated panels, or a claim that assumes the result.
 
-When the author wants to draw paper diagrams or compare visual directions, follow [the paper-figure reference workflow](references/figure-styles.md). Find actual examples matching the requested recency, venue/status and aesthetic; verify AI-generation provenance when it matters. Show the source figures, then record the author's choice and adapt the organization and visual treatment to the current study. Use the same scientific content when generated alternatives are requested. Check labels and branch logic after generation. Render measured results from real data using plotting tools.
+When the author wants to draw paper diagrams or compare visual directions, follow [the paper-figure reference workflow](references/figure-styles.md). Carry forward the confirmed blue-and-white academic technical-illustration profile unless the author specifies another reference. Adapt its visual treatment to the current study's modules and connections. When exploring a new direction, show actual examples matching the request, verify their status and provenance where relevant, and record the author's choice. Use the same scientific content when generated alternatives are requested. Check labels and branch logic after generation. Render measured results from real data using plotting tools.
 
 ## 4. Deliver a compact review
 
